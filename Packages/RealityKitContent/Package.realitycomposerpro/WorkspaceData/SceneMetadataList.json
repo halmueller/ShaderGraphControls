@@ -15,16 +15,6 @@
     "objectMetadataList" : [
       [
         "1B92B444-9387-433B-BFFE-C13D12C04879",
-        "Root",
-        "Cube",
-        "CubeMaterial"
-      ],
-      {
-        "isExpanded" : true,
-        "isLocked" : false
-      },
-      [
-        "1B92B444-9387-433B-BFFE-C13D12C04879",
         "Root"
       ],
       {
@@ -35,6 +25,16 @@
         "1B92B444-9387-433B-BFFE-C13D12C04879",
         "Root",
         "Cube"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "1B92B444-9387-433B-BFFE-C13D12C04879",
+        "Root",
+        "Cube",
+        "CubeMaterial"
       ],
       {
         "isExpanded" : true,
@@ -71,7 +71,7 @@
       [
         "AF09ED6F-1707-48FD-8720-65B998362C09",
         "Root",
-        "Sphere_Right"
+        "Sphere_Left"
       ],
       {
         "isExpanded" : true,
@@ -88,7 +88,7 @@
       [
         "AF09ED6F-1707-48FD-8720-65B998362C09",
         "Root",
-        "Sphere_Left"
+        "Sphere_Right"
       ],
       {
         "isExpanded" : true,
